@@ -2,7 +2,7 @@
 
 A big-text daily companion for older adults and their caregivers: today's reminders on a calm timeline, a plain-words weather summary, one-tap emergency contacts, and an AI companion that answers everyday questions in large, simple language. Big text is the feature, not a setting.
 
-**Live web:** TBD (deploy in progress — see Vercel)
+**Live web:** https://elderease-mauve.vercel.app
 **Figma design:** https://www.figma.com/design/OR09xTgOrPMHVqpGYVK4AQ
 **GitHub:** https://github.com/Aryanch1/ElderEase
 
